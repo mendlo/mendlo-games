@@ -6,6 +6,9 @@ The official website for **mendlogames**, a small indie studio building strange,
 
 This site introduces the studio's games:
 
+- **Chicken Trophy: Cozy Coop** (free demo out now, full game March 26, 2027): a cozy idle coop for your
+  desktop. Dock a flock of hens along any screen edge while you work, or open up the whole farm to hatch
+  over 400 breeds, dress them up and enter the County Fair.
 - **Ashburrow**: a third-person action RPG with a rogue-lite heart. One life a run, gold banked
   in full when you fall, a grave that returns half of what you lost, and co-op for up to six. Out now on Steam.
 - **Benders In Space**: mine the belts, raise colonies, and pick a side as three factions fight over a
