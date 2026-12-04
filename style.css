@@ -666,9 +666,13 @@ h3 { color: var(--studio-rust); }
 .screenshot-grid-wide {
   grid-template-columns: repeat(3, 1fr);
 }
-/* A lead shot spans the whole row, so seven shots read as one big one and a full grid below it */
+/* A lead shot spans the whole row, so the rest fill a full grid below it */
 .screenshot-grid .screenshot-lead {
   grid-column: 1 / -1;
+}
+/* Chicken Trophy has a lead and eight more: four across on wide screens, two on tablets */
+@media (min-width: 861px) {
+  .coop-band .screenshot-grid-wide { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 }
 .screenshot-grid img {
   width: 100%;
