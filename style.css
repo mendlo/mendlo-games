@@ -35,6 +35,11 @@
   --coop-ink: #3a2416;
   /* The plum night at the top of the meadow art, where it meets the studio hero */
   --coop-night: #1e1528;
+  /* The sky above the meadow, top to horizon, lifted to read on black: the studio wordmark wears these */
+  --coop-sky-lavender: #a98be6;
+  --coop-sky-rose: #e07a8c;
+  --coop-sky-sunset: #f5a05a;
+  --coop-sky-cloud: #ffe3cc;
 
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
@@ -221,11 +226,13 @@ h3 { color: var(--studio-rust); }
   font-size: clamp(3rem, 12vw, 6.5rem);
   font-weight: 800;
   letter-spacing: 0.03em;
-  color: var(--game-cream);
+  /* Sunset colors from the Chicken Trophy sky below: lavender up top, sunset at the bottom, like
+     the sky running down to the horizon, so the title and the hero beneath it read as one dusk */
+  color: var(--coop-sky-cloud);
   position: relative;
   text-shadow:
-    2px 0 var(--accent-red),
-    -2px 0 var(--studio-cyan);
+    2px 0 var(--coop-sky-rose),
+    -2px 0 var(--coop-sky-lavender);
   margin: 0;
 }
 .glitch-text::before,
@@ -237,13 +244,13 @@ h3 { color: var(--studio-rust); }
   right: 0;
 }
 .glitch-text::before {
-  color: var(--accent-red);
+  color: var(--coop-sky-lavender);
   clip-path: inset(0 0 55% 0);
   transform: translate(-3px, -2px);
   opacity: 0.7;
 }
 .glitch-text::after {
-  color: var(--studio-cyan);
+  color: var(--coop-sky-sunset);
   clip-path: inset(55% 0 0 0);
   transform: translate(3px, 2px);
   opacity: 0.7;
