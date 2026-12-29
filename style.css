@@ -755,7 +755,14 @@ h3 { color: var(--studio-rust); }
   border-top: 1px solid rgba(217, 113, 74, 0.25);
 }
 .footer-inner p { margin: 0.35rem 0; }
-.footer-social { font-size: 0.9rem; }
+.footer-social {
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
 .social-link {
   display: inline-flex;
   align-items: center;
